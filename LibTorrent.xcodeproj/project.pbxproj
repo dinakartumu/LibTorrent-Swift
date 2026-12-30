@@ -52,11 +52,18 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		A9E783EE7CA142ACAB000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D15147962AE7BE56000407AE /* libtorrent.xcodeproj */;
+			proxyType = 1;
+			remoteGlobalIDString = 5EDC03C1409B4282EFF9F606;
+			remoteInfo = "torrent-rasterbar";
+		};
 		D151479D2AE7BE56000407AE /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = D15147962AE7BE56000407AE /* libtorrent.xcodeproj */;
 			proxyType = 2;
-			remoteGlobalIDString = 03DD39AD889B452FB11A4B52;
+			remoteGlobalIDString = 4D486524426E4B85863C8AD6;
 			remoteInfo = "torrent-rasterbar";
 		};
 /* End PBXContainerItemProxy section */
@@ -356,6 +363,7 @@
 			buildRules = (
 			);
 			dependencies = (
+				A9E783EE7CA142ACAB000002 /* PBXTargetDependency */,
 			);
 			name = LibTorrent;
 			packageProductDependencies = (
@@ -457,6 +465,14 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		A9E783EE7CA142ACAB000002 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "torrent-rasterbar";
+			targetProxy = A9E783EE7CA142ACAB000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
 		D151476A2AE6AE9C000407AE /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -517,7 +533,7 @@
 					/opt/homebrew/include,
 					Thirdparty/libtorrent/include,
 				);
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACOSX_DEPLOYMENT_TARGET = 10.13;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
@@ -589,7 +605,7 @@
 					/opt/homebrew/include,
 					Thirdparty/libtorrent/include,
 				);
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACOSX_DEPLOYMENT_TARGET = 10.13;
 				MTL_ENABLE_DEBUG_INFO = NO;
@@ -629,6 +645,7 @@
 					TORRENT_USE_OPENSSL,
 					TORRENT_USE_LIBCRYPTO,
 					"TORRENT_ABI_VERSION=4",
+					"TORRENT_USE_ASSERTS=1",
 					$inherited,
 				);
 				GENERATE_INFOPLIST_FILE = YES;
@@ -767,7 +784,7 @@
 					/opt/homebrew/include,
 					Thirdparty/libtorrent/include,
 				);
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACOSX_DEPLOYMENT_TARGET = 10.13;
 				MTL_ENABLE_DEBUG_INFO = NO;
